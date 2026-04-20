@@ -1,0 +1,12 @@
+[Unit]
+Description=Encargado de alojar aurtenticación en HabitForge. 
+After=network.target
+
+[Service]
+Type=simple
+User=xaviicode
+ExecStart=node /opt/habitforge/services/auth-service/src/server.js
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
